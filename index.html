@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Happy Birthday, My Everything</title>
+    <title>Our 5 years memories</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -601,6 +601,72 @@
             z-index: 50;
         }
 
+
+        .polaroid-wrapper {
+            display: flex;
+            flex-direction: column;
+            /* Bawaan HP: Atas-bawah */
+            align-items: center;
+            width: 100%;
+        }
+
+        /* Sembunyikan teks saat di HP */
+        .polaroid-description {
+            display: none;
+        }
+
+        .timeline-item {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            margin-bottom: 80px;
+        }
+
+        .timeline-text {
+            display: none;
+        }
+
+
+        /* --- TAMPILAN PC / LAPTOP (Lebar layar di atas 768px) --- */
+        @media (min-width:768px) {
+
+            .timeline-item {
+                justify-content: center;
+            }
+
+            .timeline-text {
+                display: block;
+                position: absolute;
+                left: calc(50% + 220px);
+                top: 50%;
+                transform: translateY(-50%);
+                width: 260px;
+                text-align: left;
+            }
+
+            .timeline-text h3 {
+                color: #e6a8c4;
+                margin-bottom: 10px;
+                font-size: 18px;
+            }
+
+            .timeline-text p {
+                color: rgba(255, 255, 255, .7);
+                line-height: 1.7;
+                font-size: 14px;
+            }
+
+            .timeline-text::before {
+                content: "";
+                position: absolute;
+                left: -40px;
+                top: 15px;
+                width: 25px;
+                height: 2px;
+                background: #e6a8c4;
+            }
+        }
+
         .washi-tape {
             position: absolute;
             top: -18px;
@@ -1049,12 +1115,12 @@
             <i class="fa-solid fa-xmark"></i>
         </div>
         <div class="vinyl-wrapper">
-            <img src="foto2.jpeg" alt="Album Cover">
+            <img src="first3.jpeg" alt="Album Cover">
             <div class="vinyl-center"></div>
         </div>
         <div class="player-info">
-            <h4>Semua Aku Dirayakan</h4>
-            <p>Nadin Amizah</p>
+            <h4>About You</h4>
+            <p>The 1975</p>
         </div>
         <div class="player-controls">
             <i class="fa-solid fa-backward-step"></i>
@@ -1076,61 +1142,25 @@
 
         <div class="section-page">
             <div class="text-center">
-                <p class="subtitle scroll-reveal">a birthday serenade in bloom</p>
-                <h1 class="slide-title scroll-reveal delay-1">Happy Birthday,<br><span class="highlight">My
-                        Everything</span></h1>
+                <p class="subtitle scroll-reveal">five years, one beautiful story</p>
+                <h1 class="slide-title scroll-reveal delay-1">Our Memories,<br><span class="highlight">After 5
+                        Years</span></h1>
                 <p class="description scroll-reveal delay-2">
-                    Today the whole universe is celebrating the day you were born into my world.
-                    Terima kasih telah membawa kehangatan yang tak tergantikan ke dalam hidupku. Scroll ke bawah
-                    pelan-pelan ya!
+                    For five beautiful years, we've been writing our story together — one smile, one adventure, and one
+                    memory at a time. Every moment captured here is a reminder of how far we've come and how much we've
+                    grown. Scroll down and relive our journey with me. 🤍
                 </p>
                 <span class="scroll-reveal delay-3"
                     style="font-size: 30px; display: inline-block; animation: spinRecord 10s linear infinite;">🌸</span>
             </div>
         </div>
 
-        <div class="section-page">
-            <p class="subtitle scroll-reveal">captured in time</p>
-            <h2 class="slide-title scroll-reveal delay-1" style="font-size: 32px; text-align: center;">Our Precious
-                <span class="highlight">Moments</span></h2>
-
-            <div class="polaroid-wall">
-
-                <div class="polaroid-card tilt-left scroll-reveal delay-1"
-                    onclick="openPhotoModal('foto1.jpeg', 'Our very first date together', 'Inget ga pas hari ini? Suara Game banget tapi suara kamu jauh lebih mencuri perhatian daripada Game game itu. Salah satu hari terbaik dalam hidupku.')">
-                    <div class="washi-tape"></div>
-                    <div class="polaroid-image-frame">
-                        <img src="foto1.jpeg" alt="Sunset">
-                    </div>
-                    <p class="polaroid-caption">Our first Dates 🌸</p>
-                </div>
-
-                <div class="polaroid-card tilt-right scroll-reveal delay-2"
-                    onclick="openPhotoModal('foto5.jpeg', 'Our first sunset together', 'Tempat pelarian kita tiap kali capek sama dunia kerja/kuliah. kita menikmati sunset dan bercerita banyak hal hal lucu.')">
-                    <div class="washi-tape"></div>
-                    <div class="polaroid-image-frame">
-                        <img src="foto5.jpeg" alt="Cafe">
-                    </div>
-                    <p class="polaroid-caption">Our first sunset 🌊 </p>
-                </div>
-
-                <div class="polaroid-card tilt-left-soft scroll-reveal delay-3"
-                    onclick="openPhotoModal('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=600&auto=format&fit=crop', 'First time at the beach!', 'Suara ombak, genggaman tangan kamu, dan kumpulan kerang kecil yang sengaja kita kumpulin bareng-bareng di pesisir pantai. Semoga kita bisa balik lagi ke sini segera ya!')">
-                    <div class="washi-tape"></div>
-                    <div class="polaroid-image-frame">
-                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=600&auto=format&fit=crop"
-                            alt="Beach">
-                    </div>
-                    <p class="polaroid-caption">First time at the beach 🌊</p>
-                </div>
-
-            </div>
-        </div>
-
+        <!-- bucket -->
         <div class="section-page">
             <p class="subtitle scroll-reveal">just for you</p>
             <h2 class="slide-title scroll-reveal delay-1" style="font-size: 32px; text-align: center;">Build Your Own
-               <span class="highlight">Bouquet</span></h2>
+                <span class="highlight">Bouquet</span>
+            </h2>
             <p class="description scroll-reveal delay-2"
                 style="text-align: center; max-width: 500px; margin-bottom: 25px;">Klik jenis bunga di bawah untuk
                 merangkai satu per satu ke atas empat tangkai!</p>
@@ -1180,28 +1210,36 @@
                 </div>
             </div>
         </div>
+<!-- end bucket -->
 
+<!-- handsome -->
         <div class="section-page">
-            <p class="subtitle scroll-reveal">from the bottom of my heart</p>
-            <h2 class="slide-title scroll-reveal delay-1" style="font-size: 32px; text-align: center;">Letter <span class="highlight">For You</span>
+            <p class="subtitle scroll-reveal" style="margin-bottom: 5px;">captured in time</p>
+            <p class="mini-divider scroll-reveal delay-1">✧ ✧ ✧ ✧ ✧</p>
+            <h2 class="slide-title scroll-reveal delay-3" style="font-size: 38px; text-align: center;">Your
+                Handsome<br><span style="font-style: italic; font-family: 'Playfair Display', serif;">Pictures</span>
             </h2>
 
-            <div class="letter-container scroll-reveal delay-2">
-                <div class="letter-text">
-                    <p>Hai Sayang,</p>
-                    <p>Selamat bertambah usia ya. Lewat coretan kode digital sederhana ini, aku pengen kamu tahu kalau
-                        kehadiran kamu di hidupku adalah salah satu anugerah paling indah yang pernah semesta kasih.</p>
-                    <p>Makasih ya sudah bertahan sejauh ini, sudah berjuang melewatinya dengan hebat, dan selalu jadi
-                        orang yang penyayang. Di hari lahirmu ini, harapanku ga banyak: aku cuma pengen kamu selalu
-                        bahagia, sehat, dan ngerasa dicintai setiap detiknya.</p>
-                    <p>Apapun yang terjadi ke depannya, ingat kalau kamu ga sendirian. Aku akan selalu ada di sini, ikut
-                        merayakan setiap langkah dan setiap versi dari diri kamu. I love you, always and forever 🤍.</p>
+            <div class="beautiful-pics-grid">
+                <div class="pic-card-dark scroll-reveal delay-1">
+                    <img src="boy1.jpeg" alt="Foto Pacar">
+                    <p class="pic-caption-dark">you</p>
+                </div>
+                <div class="pic-card-dark scroll-reveal delay-2">
+                    <img src="boy2.jpeg" alt="Foto Pacar">
+                    <p class="pic-caption-dark">are</p>
+                </div>
+                <div class="pic-card-dark scroll-reveal delay-2">
+                    <img src="boy3.jpg" alt="Foto Pacar">
+                    <p class="pic-caption-dark">Handsome</p>
                 </div>
             </div>
         </div>
+<!-- handsome end -->
 
+ <!-- beautiful girl -->
         <div class="section-page">
-            <p class="subtitle scroll-reveal" style="margin-bottom: 5px;">captured in time</p>
+            <!-- <p class="subtitle scroll-reveal" style="margin-bottom: 5px;">captured in time</p> -->
             <p class="mini-divider scroll-reveal delay-1">✧ ✧ ✧ ✧ ✧</p>
             <h2 class="slide-title scroll-reveal delay-3" style="font-size: 38px; text-align: center;">Your
                 Beautiful<br><span style="font-style: italic; font-family: 'Playfair Display', serif;">Pictures</span>
@@ -1209,43 +1247,186 @@
 
             <div class="beautiful-pics-grid">
                 <div class="pic-card-dark scroll-reveal delay-1">
-                    <img src="foto2.jpeg" alt="Foto Pacar">
+                    <img src="girls1.jpg" alt="Foto Pacar">
                     <p class="pic-caption-dark">you</p>
                 </div>
                 <div class="pic-card-dark scroll-reveal delay-2">
-                    <img src="foto3.jpeg" alt="Foto Pacar">
+                    <img src="girls2.jpg" alt="Foto Pacar">
                     <p class="pic-caption-dark">are</p>
                 </div>
                 <div class="pic-card-dark scroll-reveal delay-2">
-                    <img src="foto4.jpeg" alt="Foto Pacar">
+                    <img src="girls3.JPG.jpeg" alt="Foto Pacar">
                     <p class="pic-caption-dark">Beautiful</p>
                 </div>
             </div>
         </div>
-
+<!-- beautiful end -->
+<!-- polaroid -->
         <div class="section-page">
-            <p class="subtitle scroll-reveal">a thousand words</p>
-            <h2 class="slide-title scroll-reveal delay-1" style="font-size: 32px; text-align: center;">What I Celebrate
-                About You</h2>
-            <div class="tile-grid">
-                <div class="tile scroll-reveal delay-1">
-                    <i class="fa-solid fa-star"></i>
-                    <h3>Your Soul</h3>
-                    <p>Jiwa yang paling terang dan tulus. Kamu selalu bisa membuatku merasa seperti pulang ke rumah.</p>
+            <p class="subtitle scroll-reveal">where it all began</p>
+            <h2 class="slide-title scroll-reveal delay-1" style="font-size: 32px; text-align: center;">Memories That 
+                <span class="highlight">Where First Meet</span>
+            </h2>
+
+            <div class="polaroid-wall">
+
+                <div class="polaroid-card tilt-left scroll-reveal delay-1"
+                    onclick="openPhotoModal('first1oc.jpeg', 'first take the picture with u', 'Foto pertama kita mungkin terlihat sederhana, tetapi di baliknya tersimpan awal dari begitu banyak cerita. Saat itu kita belum tahu sejauh apa perjalanan ini akan berjalan, namun foto ini menjadi saksi dari sebuah awal yang indah. 🤍')">
+                    <div class="washi-tape"></div>
+                    <div class="polaroid-image-frame">
+                        <img src="first1.jpeg" alt="Sunset">
+                    </div>
+                    <p class="polaroid-caption">First take the picture with u </p>
+                    <div class="timeline-text">
+                        <h3>first take the picture with u</h3>
+                        <p>
+                            Hari pertama kita foto bareng dan jadi awal dari semua cerita ini.
+                        </p>
+                    </div>
+
                 </div>
-                <div class="tile scroll-reveal delay-2">
-                    <i class="fa-solid fa-heart"></i>
-                    <h3>Your Kindness</h3>
-                    <p>Cara kamu melembutkan dunia ini hanya dengan kehadiranmu yang berharga.</p>
+
+                <div class="polaroid-card tilt-right scroll-reveal delay-2"
+                    onclick="openPhotoModal('first2.jpeg', 'The last in jhs with u', 'Sebuah foto di penghujung masa SMP. Mungkin itu akhir dari satu bab cerita, tetapi tanpa kita sadari, itu juga menjadi awal dari perjalanan panjang yang akan kita lalui bersama.')">
+                    <div class="washi-tape"></div>
+                    <div class="polaroid-image-frame">
+                        <img src="first2.jpeg" alt="">
+                    </div>
+                    <p class="polaroid-caption">The last in jhs with u </p>
+                    <div class="timeline-text">
+                        <h3>The last in jhs with u</h3>
+                        <p>
+                            Hari terakhir kita di JHS<br>(junior high school).
+                        </p>
+                    </div>
                 </div>
-                <div class="tile scroll-reveal delay-3">
-                    <i class="fa-solid fa-moon"></i>
-                    <h3>Your Strength</h3>
-                    <p>Ketangguhanmu melewati badai selalu menjadi inspirasi utamaku setiap hari.</p>
+
+                <div class="polaroid-card tilt-left-soft scroll-reveal delay-3"
+                    onclick="openPhotoModal('first3.jpeg', 'The last in shs with u', 'Setelah bertahun-tahun belajar, tumbuh, dan menciptakan kenangan bersama, akhirnya kita sampai di penghujung masa SMK. Foto ini menyimpan rasa bangga, haru, dan syukur karena bisa melewati salah satu fase terindah dalam hidup bersamamu. ✨')">
+                    <div class="washi-tape"></div>
+                    <div class="polaroid-image-frame">
+                        <img src="first3.jpeg"
+                            alt="">
+                    </div>
+                    <p class="polaroid-caption">the last in shs with u</p>
+                    <div class="timeline-text">
+                        <h3>The last in shs with u</h3>
+                        <p>
+                            Hari terakhir kita di SHS dan menjadi akhir cerita kita di sekolah.
+                        </p>
+                    </div>
                 </div>
+
             </div>
         </div>
+<!-- end polaroid -->
+<!-- polaroid -->
+        <div class="section-page">
+            <p class="subtitle scroll-reveal">through the 5 years</p>
+            <h2 class="slide-title scroll-reveal delay-1" style="font-size: 32px; text-align: center;">Dating that
+                <span class="highlight">We've done</span>
+            </h2>
 
+            <div class="polaroid-wall">
+
+                <div class="polaroid-card tilt-left scroll-reveal delay-1"
+                    onclick="openPhotoModal('dating1.jpeg', 'Eat after pkl', 'Di tengah lelahnya hari-hari PKL, selalu ada waktu untuk duduk bersama, berbagi cerita, dan menikmati makanan favorit. Momen sederhana yang ternyata menjadi salah satu kenangan terindah.')">
+                    <div class="washi-tape"></div>
+                    <div class="polaroid-image-frame">
+                        <img src="dating1.jpeg" alt="Sunset">
+                    </div>
+                    <p class="polaroid-caption">eat after pkl </p>
+                    <div class="timeline-text">
+                        <h3>eat after pkl 🍽️</h3>
+                        <p>
+                            Hari dimana kita makan bareng after pkl.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="polaroid-card tilt-right scroll-reveal delay-2"
+                    onclick="openPhotoModal('dating2.jpg', 'Photobox after school', 'Sepulang sekolah, kita mengabadikan satu hari biasa yang tanpa disadari akan menjadi kenangan luar biasa. Sebuah potongan waktu yang bisa kita lihat kembali kapan saja.')">
+                    <div class="washi-tape"></div>
+                    <div class="polaroid-image-frame">
+                        <img src="dating2.jpg" alt="Cafe">
+                    </div>
+                    <p class="polaroid-caption">Photobox after school</p>
+                    <div class="timeline-text">
+                        <h3>Photobox after school 📸</h3>
+                        <p>
+                            Hari dimana kita photobox setelah pulang sekolah.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="polaroid-card tilt-left-soft scroll-reveal delay-3"
+                    onclick="openPhotoModal('dating3.PNG', 'Playground date', 'Mungkin terlihat seperti kencan biasa, tetapi bagiku hari itu sangat spesial. Setiap tawa dan kebersamaan yang kita bagi membuat tempat sederhana itu menjadi salah satu kenangan favoritku. 🌸')">
+                    <div class="washi-tape"></div>
+                    <div class="polaroid-image-frame">
+                        <img src="dating3.PNG"
+                            alt="Beach">
+                    </div>
+                    <p class="polaroid-caption">Playground date 🏀</p>
+                    <div class="timeline-text">
+                        <h3>Playground date 🏀</h3>
+                        <p>
+                            Moment dimana kita playground date,disitu bener bener seru banget.
+                        </p>
+                    </div>
+                </div>
+                <div class="polaroid-card tilt-left-soft scroll-reveal delay-3"
+                    onclick="openPhotoModal('dating4.jpg', 'Play after school', 'Setelah bel sekolah berbunyi, rasanya dunia jadi milik kita berdua. Jalan pulang yang harusnya sebentar selalu terasa lebih lama karena banyak cerita, candaan, dan momen kecil yang nggak pernah membosankan. One of the simplest yet happiest memories I ever had. ✨')">
+                    <div class="washi-tape"></div>
+                    <div class="polaroid-image-frame">
+                        <img src="dating4.jpg"
+                            alt="Beach">
+                    </div>
+                    <p class="polaroid-caption">Play after school</p>
+                    <div class="timeline-text">
+                        <h3>Play after school</h3>
+                        <p>
+                            Moment dimana kita date after school.
+                        </p>
+                    </div>
+                </div>
+                <div class="polaroid-card tilt-left-soft scroll-reveal delay-3"
+                    onclick="openPhotoModal('dating5oc.jpg', 'Take the picture after perform', 'Senyum di foto ini menyimpan banyak cerita. Di baliknya ada usaha, semangat, dan rasa lega setelah memberikan penampilan terbaik hari itu. 🤍')">
+                    <div class="washi-tape"></div>
+                    <div class="polaroid-image-frame">
+                        <img src="dating5.jpg"
+                            alt="Beach">
+                    </div>
+                    <p class="polaroid-caption">Take the picture after perform</p>
+                    <div class="timeline-text">
+                        <h3>Take the picture after perform</h3>
+                        <p>
+                            Moment dimana fotbar setelah perform uprak BINA.
+                        </p>
+                    </div>
+                </div>
+                <div class="polaroid-card tilt-left-soft scroll-reveal delay-3"
+                    onclick="openPhotoModal('dating6.jpeg', 'We are after sidang pkl', 'Sebuah foto yang diambil setelah salah satu langkah penting berhasil dilewati. Rasa tegang yang berubah menjadi lega, lalu dirayakan dengan senyum yang sederhana namun penuh makna. 🌸')">
+                    <div class="washi-tape"></div>
+                    <div class="polaroid-image-frame">
+                        <img src="dating6.jpeg"
+                            alt="Beach">
+                    </div>
+                    <p class="polaroid-caption">We are after sidang pkl</p>
+                    <div class="timeline-text">
+                        <h3>We are after sidang pkl</h3>
+                        <p>
+                            Ini fotbar setelah sidang PKL.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+<!-- end polaroid -->
+
+
+<!-- thankyou start -->
         <div class="section-page">
             <div class="text-center scroll-reveal">
                 <p class="subtitle">a little gratitude</p>
@@ -1259,7 +1440,7 @@
                 <div style="font-size: 40px; color: #e6a8c4;">🤍</div>
             </div>
         </div>
-
+<!-- thankyou end -->
     </div>
 
     <script>
