@@ -21,12 +21,48 @@
         }
 
         body {
-            background-color: #0d060b;
-            /* Warna latar dasar gelap */
+            background:
+                radial-gradient(circle at top left,
+                    rgba(230, 168, 196, 0.18) 0%,
+                    transparent 30%),
+                radial-gradient(circle at bottom right,
+                    rgba(255, 182, 193, 0.15) 0%,
+                    transparent 35%),
+                linear-gradient(135deg,
+                    #0d060b 0%,
+                    #1b0f18 45%,
+                    #24111f 100%);
+
             color: #fdf8f5;
             font-family: 'Poppins', sans-serif;
             overflow-x: hidden;
             position: relative;
+        }
+
+        body::before,
+        body::after {
+            content: "";
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(120px);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        body::before {
+            width: 350px;
+            height: 350px;
+            background: rgba(230, 168, 196, 0.18);
+            top: -100px;
+            left: -100px;
+        }
+
+        body::after {
+            width: 450px;
+            height: 450px;
+            background: rgba(255, 192, 203, 0.12);
+            bottom: -150px;
+            right: -150px;
         }
 
         /* === NEW: SCROLL ANIMATION (REVEAL ON SCROLL) === */
@@ -1056,7 +1092,7 @@
         <div class="section-page">
             <p class="subtitle scroll-reveal">captured in time</p>
             <h2 class="slide-title scroll-reveal delay-1" style="font-size: 32px; text-align: center;">Our Precious
-                Moments</h2>
+                <span class="highlight">Moments</span></h2>
 
             <div class="polaroid-wall">
 
@@ -1094,7 +1130,7 @@
         <div class="section-page">
             <p class="subtitle scroll-reveal">just for you</p>
             <h2 class="slide-title scroll-reveal delay-1" style="font-size: 32px; text-align: center;">Build Your Own
-                Bouquet</h2>
+               <span class="highlight">Bouquet</span></h2>
             <p class="description scroll-reveal delay-2"
                 style="text-align: center; max-width: 500px; margin-bottom: 25px;">Klik jenis bunga di bawah untuk
                 merangkai satu per satu ke atas empat tangkai!</p>
@@ -1147,7 +1183,7 @@
 
         <div class="section-page">
             <p class="subtitle scroll-reveal">from the bottom of my heart</p>
-            <h2 class="slide-title scroll-reveal delay-1" style="font-size: 32px; text-align: center;">Letter For You
+            <h2 class="slide-title scroll-reveal delay-1" style="font-size: 32px; text-align: center;">Letter <span class="highlight">For You</span>
             </h2>
 
             <div class="letter-container scroll-reveal delay-2">
